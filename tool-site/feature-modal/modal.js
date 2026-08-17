@@ -94,6 +94,35 @@ var featureContent = {
     ].join('\n'),
   },
 
+  'flower-terminal': {
+    title: '工业终端主页',
+    icon: '🖥️',
+    html: [
+      '<div style="text-align:center;margin-bottom:16px;">',
+      '  <span style="font-size:3rem;display:block;margin-bottom:8px;">🖥️</span>',
+      '  <h2>工业终端风个人主页</h2>',
+      '  <div style="font-size:0.85rem;color:#a09080;margin-bottom:8px;">FlowerTerminal · 参考粥和终官网打造的工业终端风格个人主页</div>',
+      '  <span class="feature-nine-tag tag-ready" style="background:#e8f5e8;color:#5a8a4a;border-radius:10px;padding:2px 10px;font-size:0.7rem;font-weight:600;">可用</span>',
+      '</div>',
+      '<hr class="feature-divider">',
+      '<h3>📖 这是什么？</h3>',
+      '<p>一个<strong>工业终端风格的个人主页</strong>，样式与设计参考了明日方舟、终末地的官网。</p>',
+      '<div class="feature-highlight-box">',
+      '  <p><strong>粒子重组</strong> — 粒子蒙层 + GPU 渲染，自定义粒子图案随页面切换重组</p>',
+      '  <p><strong>滚轮切页</strong> — 页面之间、爱好之间都可用滚轮切换，不需要鼠标点击</p>',
+      '  <p><strong>工业终端视觉</strong> — HUD 四角边框、双层加载进度条、上升粒子背景</p>',
+      '  <p><strong>个人定制</strong> — 所有文本集中在 config 文件夹，改配置即改主页</p>',
+      '</div>',
+      '<h3>🛠️ 技术栈</h3>',
+      '<ul>',
+      '  <li><strong>Angular</strong> — 主框架，纯前端 SPA 展示页</li>',
+      '  <li><strong>GSAP</strong> — 复杂动画时间轴</li>',
+      '  <li><strong>PixiJS</strong> — WebGL/GPU 加速的 2D 粒子渲染</li>',
+      '</ul>',
+      '<p style="text-align:center;font-size:0.8rem;color:#b0a090;">关于项目的更多、使用方法可见：<a href="https://flowersink.com/blog/blog-detail/82" target="_blank" style="color:#b080a0;">我做了一个工业终端风个人主页</a></p>'
+    ].join('\n'),
+  },
+
   'aliyun': {
     title: '云效助手',
     icon: '🤖',
